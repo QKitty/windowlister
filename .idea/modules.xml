@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/lister.iml" filepath="$PROJECT_DIR$/lister.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/lister.main.iml" filepath="$PROJECT_DIR$/.idea/modules/lister.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/lister.test.iml" filepath="$PROJECT_DIR$/.idea/modules/lister.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/windowlister.iml" filepath="$PROJECT_DIR$/.idea/windowlister.iml" />
+    </modules>
+  </component>
+</project>
